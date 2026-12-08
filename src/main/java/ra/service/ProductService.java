@@ -8,9 +8,6 @@ import org.springframework.stereotype.Service;
 import ra.model.dto.response.PageResponse;
 import ra.model.dto.response.ProductPublicResponse;
 import ra.repository.IProductRepository;
-
-import java.util.List;
-
 @Service
 public class ProductService {
     @Autowired
